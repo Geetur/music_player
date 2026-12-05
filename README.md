@@ -28,3 +28,9 @@ Without make:
 
 Repeat: when on, Next replays the current song.
 Song length is entered in minutes (e.g. 3.5).
+
+Vivian owned liked.cpp and queue.cpp: both linked lists (add, remove, find, dequeue, display) and the Fisher-Yates shuffle.
+
+Jeter owned player.cpp: the Player logic, including play, next, repeat, status, and managing the current song.
+
+Forgot his name owned main.cpp, the Makefile, and the README: the menu, input validation, build setup, and final testing.
